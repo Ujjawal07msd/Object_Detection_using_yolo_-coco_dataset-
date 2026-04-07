@@ -1,0 +1,26 @@
+=== YOLOv8 Object Detection Project - How to Run ===
+
+1. OPEN THE FOLDER IN VS CODE:
+   - Open VS Code.
+   - Go to File > Open Folder...
+   - Select the "Deep Learning Challenging Task 1" folder from your Desktop.
+
+2. INSTALL DEPENDENCIES:
+   - Open a new terminal in VS Code (Ctrl+Shift+`).
+   - Type the following command and press Enter:
+     pip install -r requirements.txt
+
+3. RUN THE MODEL (DEMO):
+   - In the VS Code file explorer (on the left), open the "code" folder.
+   - Right-click "demo_inference.py" and select "Run Python File in Terminal".
+   - This script will:
+     a) Load the fine-tuned model from the "model" folder.
+     b) Run a prediction on an image from the "dataset" folder.
+     c) Save the result in a new folder called "demo_output" inside the project.
+
+4. VIEW RESULTS:
+   - Once the script finishes, a "demo_output" folder will appear.
+   - Inside it, you will find the image with bounding boxes drawn around detected objects.
+
+5. REPORT:
+   - "Deep Learning Task Report.docx" contains all the project details for your faculty.
